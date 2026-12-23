@@ -49,7 +49,7 @@ The pgvector template deploys the app and a Postgres database. The Pinecone temp
 | `APP_PASSWORD` | No | Password required to open the app. See the note below. |
 | `TAVILY_API_KEY` | No | [Tavily](https://app.tavily.com) |
 | `EXA_API_KEY` | No | [Exa](https://dashboard.exa.ai) |
-| `FIRECRAWL_API_KEY` | No | [Firecrawl](https://www.firecrawl.dev/referral?rid=XNXRER8X) |
+| `FIRECRAWL_API_KEY` | No | [Firecrawl](https://firecrawl.link/alphasec) |
 | `PARALLEL_API_KEY` | No | [Parallel](https://platform.parallel.ai) |
 | `PERPLEXITY_API_KEY` | No | [Perplexity](https://www.perplexity.ai/account/api) |
 | `TINYFISH_API_KEY` | No | [TinyFish](https://agent.tinyfish.ai/sign-up) |
