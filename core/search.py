@@ -27,7 +27,7 @@ class Provider:
 PROVIDERS = {
     "tavily": Provider("Tavily", "TAVILY_API_KEY", "https://app.tavily.com"),
     "exa": Provider("Exa", "EXA_API_KEY", "https://dashboard.exa.ai"),
-    "firecrawl": Provider("Firecrawl", "FIRECRAWL_API_KEY", "https://www.firecrawl.dev/referral?rid=XNXRER8X"),
+    "firecrawl": Provider("Firecrawl", "FIRECRAWL_API_KEY", "https://firecrawl.link/alphasec"),
     "parallel": Provider("Parallel", "PARALLEL_API_KEY", "https://platform.parallel.ai"),
     "perplexity": Provider("Perplexity", "PERPLEXITY_API_KEY", "https://www.perplexity.ai/account/api"),
     "tinyfish": Provider("TinyFish", "TINYFISH_API_KEY", "https://agent.tinyfish.ai/sign-up"),
